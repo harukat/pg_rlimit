@@ -12,7 +12,7 @@ but this extension allows them to be applied on a per-session basis.
 pg\_rlimit needs setrlimit(2) and getrlimit(2) for OS systemcall.
 
 pg\_rlimit uses ClientAuthentication\_hook for the PostgreSQL source.
-PostgreSQL 9.3.x to 18.x are supported.
+PostgreSQL 9.3.x to 19.x are supported.
 
 pg\_rlimit now supports only RLIMIT\_AS (Max address space).
 
